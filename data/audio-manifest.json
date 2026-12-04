@@ -1,0 +1,439 @@
+{
+  "meta": {
+    "durationSeconds": 10,
+    "sampleRateHz": 48000,
+    "channels": 1,
+    "targetRatesKbps": [
+      64,
+      96,
+      128
+    ],
+    "builds": [
+      {
+        "id": "longWindow",
+        "label": "Long window",
+        "detail": "Original 2,048-sample transform"
+      },
+      {
+        "id": "windowSwitching",
+        "label": "Window switching",
+        "detail": "Eight 256-sample blocks around detected attacks"
+      }
+    ]
+  },
+  "tracks": [
+    {
+      "id": "castanets",
+      "title": "Castanets",
+      "subtitle": "Percussion \u00b7 SQAM 27",
+      "source": "assets/source/27_castanets_single_tone_rhythm_stereo_48k_mono_first10s.wav",
+      "builds": {
+        "longWindow": {
+          "pamA": {
+            "64": {
+              "targetKbps": 64,
+              "actualKbps": 64,
+              "encodedBytes": 80000,
+              "encoded": "assets/pam-a/27_castanets_single_tone_rhythm_stereo_48k_mono_first10s_64k.mca",
+              "decoded": "assets/pam-a/27_castanets_single_tone_rhythm_stereo_48k_mono_first10s_64k_decoded.wav",
+              "playback": "assets/browser-playback/pam-a/27_castanets_single_tone_rhythm_stereo_48k_mono_first10s_64k_decoded.wav"
+            },
+            "96": {
+              "targetKbps": 96,
+              "actualKbps": 96,
+              "encodedBytes": 120000,
+              "encoded": "assets/pam-a/27_castanets_single_tone_rhythm_stereo_48k_mono_first10s_96k.mca",
+              "decoded": "assets/pam-a/27_castanets_single_tone_rhythm_stereo_48k_mono_first10s_96k_decoded.wav",
+              "playback": "assets/browser-playback/pam-a/27_castanets_single_tone_rhythm_stereo_48k_mono_first10s_96k_decoded.wav"
+            },
+            "128": {
+              "targetKbps": 128,
+              "actualKbps": 128,
+              "encodedBytes": 160000,
+              "encoded": "assets/pam-a/27_castanets_single_tone_rhythm_stereo_48k_mono_first10s_128k.mca",
+              "decoded": "assets/pam-a/27_castanets_single_tone_rhythm_stereo_48k_mono_first10s_128k_decoded.wav",
+              "playback": "assets/browser-playback/pam-a/27_castanets_single_tone_rhythm_stereo_48k_mono_first10s_128k_decoded.wav"
+            }
+          },
+          "pamB": {
+            "64": {
+              "targetKbps": 64,
+              "actualKbps": 64,
+              "encodedBytes": 80000,
+              "encoded": "assets/pam-b/27_castanets_single_tone_rhythm_stereo_48k_mono_first10s_64k.mca",
+              "decoded": "assets/pam-b/27_castanets_single_tone_rhythm_stereo_48k_mono_first10s_64k_decoded.wav",
+              "playback": "assets/browser-playback/pam-b/27_castanets_single_tone_rhythm_stereo_48k_mono_first10s_64k_decoded.wav"
+            },
+            "96": {
+              "targetKbps": 96,
+              "actualKbps": 96,
+              "encodedBytes": 120000,
+              "encoded": "assets/pam-b/27_castanets_single_tone_rhythm_stereo_48k_mono_first10s_96k.mca",
+              "decoded": "assets/pam-b/27_castanets_single_tone_rhythm_stereo_48k_mono_first10s_96k_decoded.wav",
+              "playback": "assets/browser-playback/pam-b/27_castanets_single_tone_rhythm_stereo_48k_mono_first10s_96k_decoded.wav"
+            },
+            "128": {
+              "targetKbps": 128,
+              "actualKbps": 128,
+              "encodedBytes": 160000,
+              "encoded": "assets/pam-b/27_castanets_single_tone_rhythm_stereo_48k_mono_first10s_128k.mca",
+              "decoded": "assets/pam-b/27_castanets_single_tone_rhythm_stereo_48k_mono_first10s_128k_decoded.wav",
+              "playback": "assets/browser-playback/pam-b/27_castanets_single_tone_rhythm_stereo_48k_mono_first10s_128k_decoded.wav"
+            }
+          }
+        },
+        "windowSwitching": {
+          "pamA": {
+            "64": {
+              "targetKbps": 64,
+              "actualKbps": 64,
+              "encodedBytes": 80000,
+              "encoded": "assets/pam-a-window-switching/27_castanets_single_tone_rhythm_stereo_48k_mono_first10s_64k.mca",
+              "decoded": "assets/pam-a-window-switching/27_castanets_single_tone_rhythm_stereo_48k_mono_first10s_64k_decoded.wav",
+              "playback": "assets/browser-playback/pam-a-window-switching/27_castanets_single_tone_rhythm_stereo_48k_mono_first10s_64k_decoded.wav"
+            },
+            "96": {
+              "targetKbps": 96,
+              "actualKbps": 96,
+              "encodedBytes": 120000,
+              "encoded": "assets/pam-a-window-switching/27_castanets_single_tone_rhythm_stereo_48k_mono_first10s_96k.mca",
+              "decoded": "assets/pam-a-window-switching/27_castanets_single_tone_rhythm_stereo_48k_mono_first10s_96k_decoded.wav",
+              "playback": "assets/browser-playback/pam-a-window-switching/27_castanets_single_tone_rhythm_stereo_48k_mono_first10s_96k_decoded.wav"
+            },
+            "128": {
+              "targetKbps": 128,
+              "actualKbps": 128,
+              "encodedBytes": 160000,
+              "encoded": "assets/pam-a-window-switching/27_castanets_single_tone_rhythm_stereo_48k_mono_first10s_128k.mca",
+              "decoded": "assets/pam-a-window-switching/27_castanets_single_tone_rhythm_stereo_48k_mono_first10s_128k_decoded.wav",
+              "playback": "assets/browser-playback/pam-a-window-switching/27_castanets_single_tone_rhythm_stereo_48k_mono_first10s_128k_decoded.wav"
+            }
+          },
+          "pamB": {
+            "64": {
+              "targetKbps": 64,
+              "actualKbps": 64,
+              "encodedBytes": 80000,
+              "encoded": "assets/pam-b-window-switching/27_castanets_single_tone_rhythm_stereo_48k_mono_first10s_64k.mca",
+              "decoded": "assets/pam-b-window-switching/27_castanets_single_tone_rhythm_stereo_48k_mono_first10s_64k_decoded.wav",
+              "playback": "assets/browser-playback/pam-b-window-switching/27_castanets_single_tone_rhythm_stereo_48k_mono_first10s_64k_decoded.wav"
+            },
+            "96": {
+              "targetKbps": 96,
+              "actualKbps": 96,
+              "encodedBytes": 120000,
+              "encoded": "assets/pam-b-window-switching/27_castanets_single_tone_rhythm_stereo_48k_mono_first10s_96k.mca",
+              "decoded": "assets/pam-b-window-switching/27_castanets_single_tone_rhythm_stereo_48k_mono_first10s_96k_decoded.wav",
+              "playback": "assets/browser-playback/pam-b-window-switching/27_castanets_single_tone_rhythm_stereo_48k_mono_first10s_96k_decoded.wav"
+            },
+            "128": {
+              "targetKbps": 128,
+              "actualKbps": 128,
+              "encodedBytes": 160000,
+              "encoded": "assets/pam-b-window-switching/27_castanets_single_tone_rhythm_stereo_48k_mono_first10s_128k.mca",
+              "decoded": "assets/pam-b-window-switching/27_castanets_single_tone_rhythm_stereo_48k_mono_first10s_128k_decoded.wav",
+              "playback": "assets/browser-playback/pam-b-window-switching/27_castanets_single_tone_rhythm_stereo_48k_mono_first10s_128k_decoded.wav"
+            }
+          }
+        }
+      },
+      "models": {
+        "aacAvailable": false,
+        "aac": {}
+      },
+      "playback": "assets/browser-playback/source/27_castanets_single_tone_rhythm_stereo_48k_mono_first10s.wav"
+    },
+    {
+      "id": "harpsichord",
+      "title": "Harpsichord",
+      "subtitle": "Instrument \u00b7 SQAM 40",
+      "source": "assets/source/40_harpsichord_arpegio_melodious_phrase_stereo_48k_mono_first10s.wav",
+      "builds": {
+        "longWindow": {
+          "pamA": {
+            "64": {
+              "targetKbps": 64,
+              "actualKbps": 64,
+              "encodedBytes": 80000,
+              "encoded": "assets/pam-a/40_harpsichord_arpegio_melodious_phrase_stereo_48k_mono_first10s_64k.mca",
+              "decoded": "assets/pam-a/40_harpsichord_arpegio_melodious_phrase_stereo_48k_mono_first10s_64k_decoded.wav",
+              "playback": "assets/browser-playback/pam-a/40_harpsichord_arpegio_melodious_phrase_stereo_48k_mono_first10s_64k_decoded.wav"
+            },
+            "96": {
+              "targetKbps": 96,
+              "actualKbps": 96,
+              "encodedBytes": 120000,
+              "encoded": "assets/pam-a/40_harpsichord_arpegio_melodious_phrase_stereo_48k_mono_first10s_96k.mca",
+              "decoded": "assets/pam-a/40_harpsichord_arpegio_melodious_phrase_stereo_48k_mono_first10s_96k_decoded.wav",
+              "playback": "assets/browser-playback/pam-a/40_harpsichord_arpegio_melodious_phrase_stereo_48k_mono_first10s_96k_decoded.wav"
+            },
+            "128": {
+              "targetKbps": 128,
+              "actualKbps": 128,
+              "encodedBytes": 160000,
+              "encoded": "assets/pam-a/40_harpsichord_arpegio_melodious_phrase_stereo_48k_mono_first10s_128k.mca",
+              "decoded": "assets/pam-a/40_harpsichord_arpegio_melodious_phrase_stereo_48k_mono_first10s_128k_decoded.wav",
+              "playback": "assets/browser-playback/pam-a/40_harpsichord_arpegio_melodious_phrase_stereo_48k_mono_first10s_128k_decoded.wav"
+            }
+          },
+          "pamB": {
+            "64": {
+              "targetKbps": 64,
+              "actualKbps": 64,
+              "encodedBytes": 80000,
+              "encoded": "assets/pam-b/40_harpsichord_arpegio_melodious_phrase_stereo_48k_mono_first10s_64k.mca",
+              "decoded": "assets/pam-b/40_harpsichord_arpegio_melodious_phrase_stereo_48k_mono_first10s_64k_decoded.wav",
+              "playback": "assets/browser-playback/pam-b/40_harpsichord_arpegio_melodious_phrase_stereo_48k_mono_first10s_64k_decoded.wav"
+            },
+            "96": {
+              "targetKbps": 96,
+              "actualKbps": 96,
+              "encodedBytes": 120000,
+              "encoded": "assets/pam-b/40_harpsichord_arpegio_melodious_phrase_stereo_48k_mono_first10s_96k.mca",
+              "decoded": "assets/pam-b/40_harpsichord_arpegio_melodious_phrase_stereo_48k_mono_first10s_96k_decoded.wav",
+              "playback": "assets/browser-playback/pam-b/40_harpsichord_arpegio_melodious_phrase_stereo_48k_mono_first10s_96k_decoded.wav"
+            },
+            "128": {
+              "targetKbps": 128,
+              "actualKbps": 128,
+              "encodedBytes": 160000,
+              "encoded": "assets/pam-b/40_harpsichord_arpegio_melodious_phrase_stereo_48k_mono_first10s_128k.mca",
+              "decoded": "assets/pam-b/40_harpsichord_arpegio_melodious_phrase_stereo_48k_mono_first10s_128k_decoded.wav",
+              "playback": "assets/browser-playback/pam-b/40_harpsichord_arpegio_melodious_phrase_stereo_48k_mono_first10s_128k_decoded.wav"
+            }
+          }
+        },
+        "windowSwitching": {
+          "pamA": {
+            "64": {
+              "targetKbps": 64,
+              "actualKbps": 64,
+              "encodedBytes": 80000,
+              "encoded": "assets/pam-a-window-switching/40_harpsichord_arpegio_melodious_phrase_stereo_48k_mono_first10s_64k.mca",
+              "decoded": "assets/pam-a-window-switching/40_harpsichord_arpegio_melodious_phrase_stereo_48k_mono_first10s_64k_decoded.wav",
+              "playback": "assets/browser-playback/pam-a-window-switching/40_harpsichord_arpegio_melodious_phrase_stereo_48k_mono_first10s_64k_decoded.wav"
+            },
+            "96": {
+              "targetKbps": 96,
+              "actualKbps": 96,
+              "encodedBytes": 120000,
+              "encoded": "assets/pam-a-window-switching/40_harpsichord_arpegio_melodious_phrase_stereo_48k_mono_first10s_96k.mca",
+              "decoded": "assets/pam-a-window-switching/40_harpsichord_arpegio_melodious_phrase_stereo_48k_mono_first10s_96k_decoded.wav",
+              "playback": "assets/browser-playback/pam-a-window-switching/40_harpsichord_arpegio_melodious_phrase_stereo_48k_mono_first10s_96k_decoded.wav"
+            },
+            "128": {
+              "targetKbps": 128,
+              "actualKbps": 128,
+              "encodedBytes": 160000,
+              "encoded": "assets/pam-a-window-switching/40_harpsichord_arpegio_melodious_phrase_stereo_48k_mono_first10s_128k.mca",
+              "decoded": "assets/pam-a-window-switching/40_harpsichord_arpegio_melodious_phrase_stereo_48k_mono_first10s_128k_decoded.wav",
+              "playback": "assets/browser-playback/pam-a-window-switching/40_harpsichord_arpegio_melodious_phrase_stereo_48k_mono_first10s_128k_decoded.wav"
+            }
+          },
+          "pamB": {
+            "64": {
+              "targetKbps": 64,
+              "actualKbps": 64,
+              "encodedBytes": 80000,
+              "encoded": "assets/pam-b-window-switching/40_harpsichord_arpegio_melodious_phrase_stereo_48k_mono_first10s_64k.mca",
+              "decoded": "assets/pam-b-window-switching/40_harpsichord_arpegio_melodious_phrase_stereo_48k_mono_first10s_64k_decoded.wav",
+              "playback": "assets/browser-playback/pam-b-window-switching/40_harpsichord_arpegio_melodious_phrase_stereo_48k_mono_first10s_64k_decoded.wav"
+            },
+            "96": {
+              "targetKbps": 96,
+              "actualKbps": 96,
+              "encodedBytes": 120000,
+              "encoded": "assets/pam-b-window-switching/40_harpsichord_arpegio_melodious_phrase_stereo_48k_mono_first10s_96k.mca",
+              "decoded": "assets/pam-b-window-switching/40_harpsichord_arpegio_melodious_phrase_stereo_48k_mono_first10s_96k_decoded.wav",
+              "playback": "assets/browser-playback/pam-b-window-switching/40_harpsichord_arpegio_melodious_phrase_stereo_48k_mono_first10s_96k_decoded.wav"
+            },
+            "128": {
+              "targetKbps": 128,
+              "actualKbps": 128,
+              "encodedBytes": 160000,
+              "encoded": "assets/pam-b-window-switching/40_harpsichord_arpegio_melodious_phrase_stereo_48k_mono_first10s_128k.mca",
+              "decoded": "assets/pam-b-window-switching/40_harpsichord_arpegio_melodious_phrase_stereo_48k_mono_first10s_128k_decoded.wav",
+              "playback": "assets/browser-playback/pam-b-window-switching/40_harpsichord_arpegio_melodious_phrase_stereo_48k_mono_first10s_128k_decoded.wav"
+            }
+          }
+        }
+      },
+      "models": {
+        "aacAvailable": true,
+        "aac": {
+          "64": {
+            "targetKbps": 64,
+            "actualKbps": 57.0,
+            "encodedBytes": 133062,
+            "encoded": "assets/aac-reference/harpsichord_aacLC_64k.m4a",
+            "decoded": "assets/aac-reference/harpsichord_aacLC_64k_decoded.wav",
+            "playback": "assets/browser-playback/aac-reference/harpsichord_aacLC_64k_decoded.wav"
+          },
+          "96": {
+            "targetKbps": 96,
+            "actualKbps": 83.1,
+            "encodedBytes": 165837,
+            "encoded": "assets/aac-reference/harpsichord_aacLC_96k.m4a",
+            "decoded": "assets/aac-reference/harpsichord_aacLC_96k_decoded.wav",
+            "playback": "assets/browser-playback/aac-reference/harpsichord_aacLC_96k_decoded.wav"
+          },
+          "128": {
+            "targetKbps": 128,
+            "actualKbps": 116.3,
+            "encodedBytes": 207513,
+            "encoded": "assets/aac-reference/harpsichord_aacLC_128k.m4a",
+            "decoded": "assets/aac-reference/harpsichord_aacLC_128k_decoded.wav",
+            "playback": "assets/browser-playback/aac-reference/harpsichord_aacLC_128k_decoded.wav"
+          }
+        }
+      },
+      "playback": "assets/browser-playback/source/40_harpsichord_arpegio_melodious_phrase_stereo_48k_mono_first10s.wav"
+    },
+    {
+      "id": "speech",
+      "title": "Female speech",
+      "subtitle": "Voice \u00b7 SQAM 49",
+      "source": "assets/source/49_female_speech_english_mono_48k_mono_first10s.wav",
+      "builds": {
+        "longWindow": {
+          "pamA": {
+            "64": {
+              "targetKbps": 64,
+              "actualKbps": 64,
+              "encodedBytes": 80000,
+              "encoded": "assets/pam-a/49_female_speech_english_mono_48k_mono_first10s_64k.mca",
+              "decoded": "assets/pam-a/49_female_speech_english_mono_48k_mono_first10s_64k_decoded.wav",
+              "playback": "assets/browser-playback/pam-a/49_female_speech_english_mono_48k_mono_first10s_64k_decoded.wav"
+            },
+            "96": {
+              "targetKbps": 96,
+              "actualKbps": 96,
+              "encodedBytes": 120000,
+              "encoded": "assets/pam-a/49_female_speech_english_mono_48k_mono_first10s_96k.mca",
+              "decoded": "assets/pam-a/49_female_speech_english_mono_48k_mono_first10s_96k_decoded.wav",
+              "playback": "assets/browser-playback/pam-a/49_female_speech_english_mono_48k_mono_first10s_96k_decoded.wav"
+            },
+            "128": {
+              "targetKbps": 128,
+              "actualKbps": 128,
+              "encodedBytes": 160000,
+              "encoded": "assets/pam-a/49_female_speech_english_mono_48k_mono_first10s_128k.mca",
+              "decoded": "assets/pam-a/49_female_speech_english_mono_48k_mono_first10s_128k_decoded.wav",
+              "playback": "assets/browser-playback/pam-a/49_female_speech_english_mono_48k_mono_first10s_128k_decoded.wav"
+            }
+          },
+          "pamB": {
+            "64": {
+              "targetKbps": 64,
+              "actualKbps": 64,
+              "encodedBytes": 80000,
+              "encoded": "assets/pam-b/49_female_speech_english_mono_48k_mono_first10s_64k.mca",
+              "decoded": "assets/pam-b/49_female_speech_english_mono_48k_mono_first10s_64k_decoded.wav",
+              "playback": "assets/browser-playback/pam-b/49_female_speech_english_mono_48k_mono_first10s_64k_decoded.wav"
+            },
+            "96": {
+              "targetKbps": 96,
+              "actualKbps": 96,
+              "encodedBytes": 120000,
+              "encoded": "assets/pam-b/49_female_speech_english_mono_48k_mono_first10s_96k.mca",
+              "decoded": "assets/pam-b/49_female_speech_english_mono_48k_mono_first10s_96k_decoded.wav",
+              "playback": "assets/browser-playback/pam-b/49_female_speech_english_mono_48k_mono_first10s_96k_decoded.wav"
+            },
+            "128": {
+              "targetKbps": 128,
+              "actualKbps": 128,
+              "encodedBytes": 160000,
+              "encoded": "assets/pam-b/49_female_speech_english_mono_48k_mono_first10s_128k.mca",
+              "decoded": "assets/pam-b/49_female_speech_english_mono_48k_mono_first10s_128k_decoded.wav",
+              "playback": "assets/browser-playback/pam-b/49_female_speech_english_mono_48k_mono_first10s_128k_decoded.wav"
+            }
+          }
+        },
+        "windowSwitching": {
+          "pamA": {
+            "64": {
+              "targetKbps": 64,
+              "actualKbps": 64,
+              "encodedBytes": 80000,
+              "encoded": "assets/pam-a-window-switching/49_female_speech_english_mono_48k_mono_first10s_64k.mca",
+              "decoded": "assets/pam-a-window-switching/49_female_speech_english_mono_48k_mono_first10s_64k_decoded.wav",
+              "playback": "assets/browser-playback/pam-a-window-switching/49_female_speech_english_mono_48k_mono_first10s_64k_decoded.wav"
+            },
+            "96": {
+              "targetKbps": 96,
+              "actualKbps": 96,
+              "encodedBytes": 120000,
+              "encoded": "assets/pam-a-window-switching/49_female_speech_english_mono_48k_mono_first10s_96k.mca",
+              "decoded": "assets/pam-a-window-switching/49_female_speech_english_mono_48k_mono_first10s_96k_decoded.wav",
+              "playback": "assets/browser-playback/pam-a-window-switching/49_female_speech_english_mono_48k_mono_first10s_96k_decoded.wav"
+            },
+            "128": {
+              "targetKbps": 128,
+              "actualKbps": 128,
+              "encodedBytes": 160000,
+              "encoded": "assets/pam-a-window-switching/49_female_speech_english_mono_48k_mono_first10s_128k.mca",
+              "decoded": "assets/pam-a-window-switching/49_female_speech_english_mono_48k_mono_first10s_128k_decoded.wav",
+              "playback": "assets/browser-playback/pam-a-window-switching/49_female_speech_english_mono_48k_mono_first10s_128k_decoded.wav"
+            }
+          },
+          "pamB": {
+            "64": {
+              "targetKbps": 64,
+              "actualKbps": 64,
+              "encodedBytes": 80000,
+              "encoded": "assets/pam-b-window-switching/49_female_speech_english_mono_48k_mono_first10s_64k.mca",
+              "decoded": "assets/pam-b-window-switching/49_female_speech_english_mono_48k_mono_first10s_64k_decoded.wav",
+              "playback": "assets/browser-playback/pam-b-window-switching/49_female_speech_english_mono_48k_mono_first10s_64k_decoded.wav"
+            },
+            "96": {
+              "targetKbps": 96,
+              "actualKbps": 96,
+              "encodedBytes": 120000,
+              "encoded": "assets/pam-b-window-switching/49_female_speech_english_mono_48k_mono_first10s_96k.mca",
+              "decoded": "assets/pam-b-window-switching/49_female_speech_english_mono_48k_mono_first10s_96k_decoded.wav",
+              "playback": "assets/browser-playback/pam-b-window-switching/49_female_speech_english_mono_48k_mono_first10s_96k_decoded.wav"
+            },
+            "128": {
+              "targetKbps": 128,
+              "actualKbps": 128,
+              "encodedBytes": 160000,
+              "encoded": "assets/pam-b-window-switching/49_female_speech_english_mono_48k_mono_first10s_128k.mca",
+              "decoded": "assets/pam-b-window-switching/49_female_speech_english_mono_48k_mono_first10s_128k_decoded.wav",
+              "playback": "assets/browser-playback/pam-b-window-switching/49_female_speech_english_mono_48k_mono_first10s_128k_decoded.wav"
+            }
+          }
+        }
+      },
+      "models": {
+        "aacAvailable": true,
+        "aac": {
+          "64": {
+            "targetKbps": 64,
+            "actualKbps": 65.7,
+            "encodedBytes": 143954,
+            "encoded": "assets/aac-reference/speech_aacLC_64k.m4a",
+            "decoded": "assets/aac-reference/speech_aacLC_64k_decoded.wav",
+            "playback": "assets/browser-playback/aac-reference/speech_aacLC_64k_decoded.wav"
+          },
+          "96": {
+            "targetKbps": 96,
+            "actualKbps": 98.2,
+            "encodedBytes": 184823,
+            "encoded": "assets/aac-reference/speech_aacLC_96k.m4a",
+            "decoded": "assets/aac-reference/speech_aacLC_96k_decoded.wav",
+            "playback": "assets/browser-playback/aac-reference/speech_aacLC_96k_decoded.wav"
+          },
+          "128": {
+            "targetKbps": 128,
+            "actualKbps": 129.8,
+            "encodedBytes": 224427,
+            "encoded": "assets/aac-reference/speech_aacLC_128k.m4a",
+            "decoded": "assets/aac-reference/speech_aacLC_128k_decoded.wav",
+            "playback": "assets/browser-playback/aac-reference/speech_aacLC_128k_decoded.wav"
+          }
+        }
+      },
+      "playback": "assets/browser-playback/source/49_female_speech_english_mono_48k_mono_first10s.wav"
+    }
+  ]
+}

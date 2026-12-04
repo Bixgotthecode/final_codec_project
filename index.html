@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f4f3ee">
+    <meta name="description" content="Listen and compare custom AAC-style codec builds at matched rates.">
+    <title>Codec Listening Room</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="data/audio-manifest.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="wordmark" href="#top" aria-label="Codec listening room home">
+          <span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+          <span>CODEC LISTENING ROOM<small>PSYCHOACOUSTICS / FINAL SET</small></span>
+        </a>
+        <div class="topbar-meta">3 excerpts <b>·</b> 2 PAMs <b>·</b> 3 rates</div>
+      </header>
+
+      <main id="top">
+        <section class="intro">
+          <p class="eyebrow">MATCHED LISTENING COMPARISON</p>
+          <h1>Same excerpt.<br><em>Different codec choices.</em></h1>
+          <p class="intro-copy">Choose a source, window build and bitrate, then compare the decoded versions with one shared player.</p>
+          <div class="format-line"><span>10 seconds</span><span>48 kHz mono</span><span>Prepared without loudness normalization</span></div>
+        </section>
+
+        <section class="listening-room" aria-labelledby="listen-title">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">LISTEN</p>
+              <h2 id="listen-title">Choose a condition</h2>
+            </div>
+            <p class="switching-note">When A/B is switched during playback, the player keeps its position and volume.</p>
+          </div>
+
+          <div class="control-panel">
+            <label class="control-field excerpt-field" for="excerpt-select">
+              <span>EXCERPT</span>
+              <select id="excerpt-select"></select>
+            </label>
+
+            <fieldset class="control-field">
+              <legend>WINDOW BUILD</legend>
+              <div class="segmented" id="build-selector" role="group" aria-label="Choose transform window build">
+                <button type="button" data-build="longWindow" aria-pressed="false">Long window</button>
+                <button type="button" data-build="windowSwitching" aria-pressed="true">Window switching</button>
+              </div>
+            </fieldset>
+
+            <fieldset class="control-field rate-field">
+              <legend>TARGET RATE</legend>
+              <div class="rate-select" id="rate-selector" role="group" aria-label="Choose target bitrate">
+                <button type="button" data-rate="64" aria-pressed="true">64 <small>kb/s</small></button>
+                <button type="button" data-rate="96" aria-pressed="false">96 <small>kb/s</small></button>
+                <button type="button" data-rate="128" aria-pressed="false">128 <small>kb/s</small></button>
+              </div>
+            </fieldset>
+          </div>
+
+          <div id="condition-list" class="condition-list" aria-live="polite"></div>
+
+          <div class="player-panel">
+            <div class="player-heading">
+              <div><p class="eyebrow">NOW PLAYING</p><h3 id="playing-label">Baseline PAM · Castanets</h3></div>
+              <span id="playing-meta" class="playing-meta"></span>
+            </div>
+            <audio id="audio-player" controls preload="metadata"></audio>
+            <p class="player-caption">All conditions use the same prepared excerpt. Use the shared volume control for A/B listening.</p>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>Custom PAM outputs are AAC-style research codecs in the MCA format, not standards-compliant AAC bitstreams.</span>
+        <span>Audio is provided for listening and comparison.</span>
+      </footer>
+    </div>
+  </body>
+</html>
